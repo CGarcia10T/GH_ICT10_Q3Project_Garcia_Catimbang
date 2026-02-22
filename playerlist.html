@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+        <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+
+        <title>Intramurals: Player List</title>
+    </head>
+<body>
+    <nav class="navbar navbar-expand-sm" id="whole-navbar">
+        <div class="container-fluid">
+            <span class="navbar-text" id="text">INTRAMURALS SY 2025-2026</span>
+        </div>
+        <div class="container-fluid">
+            <ul class="navbar-nav" id="navbar">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" id="text">Sign Up</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="teamchecker.html" id="text">Team Checker</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="playerlist.html" id="text">Player List</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" id="main">
+        <h3 id="title" class="text-center">Intramurals Player List</h3>
+        <p class="text-center">This page will display the list of players who have signed up for Intramurals.</p>
+        <div>
+            <button type="button" class="btn form-control" py-click="playerList" id="button">See Players</button>
+        </div>
+        <hr>
+        <div class="container" id="output"></div>
+    </div>
+
+    <footer id="footer">
+        <p><i>Calvin Garcia, Phoebe Catimbang | 10-Topaz | SY 2025-2026 </i></p>
+    </footer>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
